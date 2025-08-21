@@ -1,6 +1,6 @@
 print('Hola mundo')
 
-def saludo(nombre:str) :
-    return print('hola mundo')
+def saludo(nombre:str):
+  print('hola', nombre)
 
-saludo('franco')
+saludo("franco")
